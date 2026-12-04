@@ -2,6 +2,7 @@ package com.languagefundamentals.methods;
 
 import java.util.Scanner;
 
+//ii) No return type + With Parameters 
 public class BankAccount {
 
 	double balance = 10000.00;
